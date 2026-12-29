@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yes or No</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Yes or No</h1>
+
+      <form id="question-form">
+        <label for="question">Ask a question</label>
+        <input
+          id="question"
+          name="question"
+          type="text"
+          placeholder="Should I try something new?"
+          autocomplete="off"
+          required
+        />
+        <button id="answer-button" type="submit">Get answer</button>
+      </form>
+
+      <section class="answer" aria-live="polite" aria-atomic="true">
+        <p id="status" class="status"></p>
+        <p id="answer" class="answer-text"></p>
+        <img id="answer-image" class="answer-image" alt="" hidden />
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
